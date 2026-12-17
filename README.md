@@ -8,7 +8,7 @@ En el video se explica cómo crear un proyecto MVC con Laravel desde cero y cóm
 
 | | |
 |---|---|
-| Video explicativo | _(pendiente: enlace de Loom o YouTube)_ |
+| Video explicativo | https://youtu.be/gmK5Z4xkNuY |
 | Repositorio | https://github.com/Sthefanoz/minicore-2 |
 | Proyecto desplegado | https://minicore-comisiones.onrender.com |
 
