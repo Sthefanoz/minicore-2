@@ -1,8 +1,16 @@
-# MiniCore: Cálculo de Comisiones (Laravel MVC)
+# MiniCore 2: Cálculo de Comisiones (Laravel MVC)
 
 Aplicación en Laravel que filtra las ventas por un rango de fechas y calcula la comisión de cada vendedor según tramos de monto.
 
-**Demo en línea:** https://minicore-comisiones.onrender.com
+En el video se explica cómo crear un proyecto MVC con Laravel desde cero y cómo filtrar las ventas dentro de un rango de fechas para calcular la comisión de cada vendedor.
+
+## Enlaces
+
+| | |
+|---|---|
+| Video explicativo | _(pendiente: enlace de Loom o YouTube)_ |
+| Repositorio | https://github.com/Sthefanoz/minicore-2 |
+| Proyecto desplegado | https://minicore-comisiones.onrender.com |
 
 > Está en el plan gratuito de Render: si no ha tenido visitas recientes, la primera carga puede tardar unos 50 segundos.
 
@@ -56,3 +64,26 @@ Desplegado en Render con Docker (`Dockerfile`, `docker/entrypoint.sh` y `render.
 ```bash
 php artisan test
 ```
+
+## Documentación de Laravel (MVC)
+
+- Documentación oficial de Laravel 12: https://laravel.com/docs/12.x
+- Rutas: https://laravel.com/docs/12.x/routing
+- Controladores: https://laravel.com/docs/12.x/controllers
+- Modelos (Eloquent ORM): https://laravel.com/docs/12.x/eloquent
+- Relaciones entre modelos: https://laravel.com/docs/12.x/eloquent-relationships
+- Vistas (Blade): https://laravel.com/docs/12.x/blade
+- Validación: https://laravel.com/docs/12.x/validation
+- Migraciones: https://laravel.com/docs/12.x/migrations
+- Seeders: https://laravel.com/docs/12.x/seeding
+- Pruebas: https://laravel.com/docs/12.x/testing
+
+### Videos usados para aprender Laravel
+
+- _(pendiente: enlace 1)_
+- _(pendiente: enlace 2)_
+
+## Contacto
+
+- _(pendiente: correo institucional @udla.edu.ec)_
+- _(pendiente: correo personal)_
