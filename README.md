@@ -80,10 +80,9 @@ php artisan test
 
 ### Videos usados para aprender Laravel
 
-- _(pendiente: enlace 1)_
-- _(pendiente: enlace 2)_
+- https://www.youtube.com/watch?v=PaYwBzH_WSI
+- https://www.youtube.com/watch?v=rn2LCOeNPds
 
 ## Contacto
 
-- _(pendiente: correo institucional @udla.edu.ec)_
-- _(pendiente: correo personal)_
+- martin.zambrano.calle@udla.edu.ec
